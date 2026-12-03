@@ -1,4 +1,4 @@
-# High Hz Unlocker (CH version, After all, in the global version everything is the same, but without the peak refresh rate.
+# High Hz Unlocker (CH version, After all, in the global version everything is the same, but without the peak_refresh_rate.
 
 An Android app for devices running Oplus firmware (ColorOS, OxygenOS, realme UI) that keeps the screen at a high refresh rate in apps and games that the system would otherwise limit.
 
